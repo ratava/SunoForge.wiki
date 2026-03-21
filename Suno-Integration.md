@@ -16,7 +16,7 @@ SunoForge is designed to export songs in a format ready for direct use in [Suno]
 | **Copy Style Prompt** | Suno's **Style of Music** field |
 | **Copy Lyrics** | Suno's **Lyrics** field |
 
-4. Create your track in Suno
+1. Create your track in Suno
 
 ---
 

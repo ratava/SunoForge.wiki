@@ -63,13 +63,33 @@ Then in SunoForge:
 
 This option requires a locally running OpenAI-compatible server (e.g. [LM Studio](https://lmstudio.ai), [Ollama](https://ollama.com), vLLM).
 
-1. Start your local LLM server with a model loaded
+> ⚠️ **CORS must be enabled on your local LLM server.** SunoForge runs in the browser and makes requests directly from the page to your server. Without CORS headers, the browser will block every request — model fetches and generation calls will both fail silently or with a network error.
+>
+> - **LM Studio** — enable CORS in *Settings → Local Server → Enable CORS*
+> - **Ollama** — set the environment variable `OLLAMA_ORIGINS=*` before starting (or your specific origin, e.g. `http://localhost:8080`)
+> - **vLLM / other servers** — start with `--allowed-origins "*"` or the equivalent CORS flag for your server
+
+1. Start your local LLM server with CORS enabled and a model loaded
 2. In SunoForge, expand the API bar and enter your server address in the **Local LLM Server** field (e.g. `http://localhost:1234`)
 3. Optionally enter an **Auth Key** if your server requires one
 4. Click **Save** — this also auto-fetches the available models from `/v1/models`
 5. Or click **Fetch Models** separately to refresh the model list
 
 > If your server does not require authentication, leave the Auth Key field blank.
+
+### Choosing a Model for SunoForge
+
+Not all local models are equal for this use case. For best results, the model you run must meet all of the following criteria:
+
+| Requirement | Why it matters |
+| --- | --- |
+| **Text → text chat completion** | SunoForge uses the `/v1/chat/completions` endpoint exclusively. Vision, embedding, and image-generation models will not work. |
+| **Instruction following** | SunoForge sends structured, multi-paragraph prompts. A base/completion model will produce poor or garbled output — use an instruct or chat-tuned variant. |
+| **Music theory & style knowledge** | The model must understand concepts like chord progressions, song structure, verse/chorus form, genre conventions, and production terminology to produce useful output. |
+| **Suno prompt awareness** | Ideally the model has seen Suno-style style prompts in training, or is a general-purpose model with broad creative-writing knowledge. Smaller models (< 7B parameters) often lack the depth needed for consistent quality. |
+| **Large context window** | Full song prompts with structure, lyrics, and production notes can be long. A context window of **8k tokens or more** is recommended; 16k+ is ideal. |
+
+**Recommended model types:** General-purpose instruct models in the 8B–34B parameter range tend to work well — for example, Llama 3 Instruct, Mistral Instruct, Qwen2.5 Instruct, or Gemma 2 Instruct. Avoid code-specialist or embedding models.
 
 ---
 
