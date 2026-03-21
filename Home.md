@@ -26,18 +26,18 @@ No installation is required. SunoForge runs entirely in your browser.
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 ### Two Main Workflows
 
-#### 🎨 Generate from Scratch
+#### Generate from Scratch
 
 - Start with just an idea, concept, or title
 - AI generates complete lyrics, style prompts, and chord progressions
 - Full control over genre, mood, structure, vocals, and production
 - Perfect for: new song ideas, creative exploration, complete AI-assisted composition
 
-#### 🔄 Analyze & Import
+#### Analyze & Import
 
 - Import existing lyrics or style descriptions from Suno (or anywhere)
 - AI analyzes and auto-configures all settings
@@ -46,15 +46,15 @@ No installation is required. SunoForge runs entirely in your browser.
 
 ### What You Get
 
-- ✅ Complete song lyrics with professional structure
-- ✅ Suno-compatible style prompts (genre, mood, era, production)
-- ✅ Suggested chord progressions by section
-- ✅ Export-ready format for immediate use in Suno
-- ✅ Full creative control with granular options
+- Complete song lyrics with professional structure
+- Suno-compatible style prompts (genre, mood, era, production)
+- Suggested chord progressions by section
+- Export-ready format for immediate use in Suno
+- Full creative control with granular options
 
 ---
 
-## 📖 Wiki Contents
+## Wiki Contents
 
 | Page | Description |
 | --- | --- |
