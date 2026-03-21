@@ -1,6 +1,6 @@
 # SunoForge Wiki
 
-- [🏠 Home](Home)
+- [Home](Home)
 
 ---
 
