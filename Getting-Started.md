@@ -44,8 +44,6 @@ Then in SunoForge:
 3. Click **Save**
 4. The status indicator will change to **✓ ready** and the model list will populate with your available Gemini models
 
-![API Key setup](https://github.com/ratava/SunoForge/blob/main/images/apikey.png?raw=true)
-
 ---
 
 ## Setup — OpenRouter Key
