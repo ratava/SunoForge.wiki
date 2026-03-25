@@ -47,6 +47,7 @@ Define vocal characteristics and arrangements.
 - Male Duo
 - Female Duo
 - Male & Female Duo
+- Choir/Ensemble
 - **Instrumental** (no vocals — provides performance directions instead)
 
 ### Vocal Profiles
@@ -55,19 +56,22 @@ When a vocal type is selected (not Instrumental):
 
 | Option | Choices |
 | --- | --- |
-| **Gender** | Male, Female, Non-Binary, or AI Choose |
-| **Age** | Young, Middle-Aged, Older, Timeless, or AI Choose |
-| **Range** | Low, Mid, High, Wide, or AI Choose |
-| **Tone** | Rough, Smooth, Breathy, Powerful, Soulful, Raspy, Clear, or AI Choose |
-| **Style** | Crooning, Belting, Spoken-Word, Rap Flow, Vibrato-Heavy, Straight Tone, or AI Choose |
+| **Gender** | Male, Female, Both |
+| **Accent** | America, Australia, British, New Zealand, Spanish, French, Italian, German, Russian, Japanese, Chinese, Korean, African, Jamacian or Custom |
+| **Style** | Clean, Gritty, Deep, Breathy, Airy, Etheriam Raspy, Smooth, Powerful, Falsetto, High-Pitched, Husky, Sultry, Restrained, Dynamic, Wide Ranged, Vocalization, Robotic, Autotuned, Pitched Vocals, Custom |
 
 ### Choir / Backing Vocals
 
 Optionally add a choir or backing vocals:
 
 - Enable/disable toggle
-- Configure gender and ensemble size (small/large)
-- Choose when they appear: chorus only, bridge only, or throughout
+- Ensemble size (small/medium/large/extra large)
+
+| Option | Choices |
+| --- | --- |
+| **Gender** | Male, Female, Both |
+| **Accent** | America, Australia, British, New Zealand, Spanish, French, Italian, German, Russian, Japanese, Chinese, Korean, African, Jamacian or Custom |
+| **Style** | Clean, Gritty, Deep, Breathy, Airy, Etheriam Raspy, Smooth, Powerful, Falsetto, High-Pitched, Husky, Sultry, Restrained, Dynamic, Wide Ranged, Vocalization, Robotic, Autotuned, Pitched Vocals, Custom |
 
 ---
 
