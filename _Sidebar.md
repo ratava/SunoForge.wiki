@@ -2,13 +2,9 @@
 
 - [Home](Home)
 
----
-
 ## Getting Started
 
 - [Getting Started](Getting-Started)
-
----
 
 ## Reference
 
@@ -16,14 +12,10 @@
 - [Right Panel Tabs](Right-Panel-Tabs)
 - [Key Features](Key-Features)
 
----
-
 ## Guides
 
 - [Tips & Best Practices](Tips-and-Best-Practices)
 - [Suno Integration](Suno-Integration)
-
----
 
 ## Other
 
