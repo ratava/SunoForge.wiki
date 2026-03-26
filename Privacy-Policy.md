@@ -14,21 +14,21 @@ Below is our privacy policy which incorporates these goals. If you have question
 
 ### WEBSITE VISITORS
 
-SunoForge does not directly collect anoymous usage stattics. However GitHub who is the hosting privider for SunoForge has the right to do so. Please read their privacy policy for further information.
+SunoForge does not directly collect anonymous usage statics. However GitHub who is the hosting provider for SunoForge has the right to do so. Please read their privacy policy for further information.
 
 [GitHub General Privacy Policy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 ### COOKIES
 
-SunoForce does not use Coookies for the purpose of tracking sesions or usage
+SunoForge does not use Cookies for the purpose of tracking sessions or usage
 
 ### LOCAL BROWSER STORAGE
 
-SunoForge for the purpose of website functionality may use your Browser Local Storage. At no point is this data saved to our servers. Protection of this information is the responsability of the end user. This information may contain sensitive API keys for third party services.
+SunoForge for the purpose of website functionality may use your Browser Local Storage. At no point is this data saved to our servers. Protection of this information is the responsibility of the end user. This information may contain sensitive API keys for third party services.
 
 ### 3rd Party Data Storage Services
 
-SunoForge for the purpose of website functionality may use 3rd Part Storage Serviecs (e.g Google Drive) only with your consent and permission. At no point is this information stored on our server and is provided directly to the 3rd Part Storage Service via secured SSL ecrypted transfers. Protection of the data that is stored by SunoForge is the responsability of the end user
+SunoForge for the purpose of website functionality may use 3rd Part Storage Services (e.g. Google Drive) only with your consent and permission. At no point is this information stored on our server and is provided directly to the 3rd Part Storage Service via secured SSL encrypted transfers. Protection of the data that is stored by SunoForge is the responsibility of the end user
 
 ### ADVERTISEMENTS
 
@@ -37,3 +37,5 @@ SunoForge does not present any advertisement. No information is shared with 3rd 
 ### PRIVACY POLICY CHANGES
 
 Although most changes are likely to be minor, SunoForge may change its Privacy Policy from time to time, and at SunoForge's sole discretion. SunoForge encourages visitors to frequently check this page for any changes to its Privacy Policy. Your continued use of this site after any change in this Privacy Policy will constitute your acceptance of such changes.
+
+*Previous: [Interface Language](Interface-Language) · Next: [Suno Integration](Suno-Integration)*
