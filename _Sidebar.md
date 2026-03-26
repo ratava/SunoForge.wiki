@@ -20,5 +20,5 @@
 ## Other
 
 - [Interface Language](Interface-Language)
-- [Privacy & Security](Privacy-and-Security)
+- [Privacy & Security](Privacy-Policy)
 - [FAQ](FAQ)
