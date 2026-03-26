@@ -28,7 +28,7 @@ SunoForge for the purpose of website functionality may use your Browser Local St
 
 ### 3rd Party Data Storage Services
 
-SunoForge for the purpose of website functionality may use 3rd Part Storage Services (e.g. Google Drive) only with your consent and permission. At no point is this information stored on our server and is provided directly to the 3rd Part Storage Service via secured SSL encrypted transfers. Protection of the data that is stored by SunoForge is the responsibility of the end user
+SunoForge for the purpose of website functionality may use 3rd Party Storage Services (e.g. Google Drive) only with your consent and permission. At no point is this information stored on our server and is provided directly to the 3rd Part Storage Service via secured SSL encrypted transfers. Protection of the data that is stored by SunoForge is the responsibility of the end user
 
 ### ADVERTISEMENTS
 
